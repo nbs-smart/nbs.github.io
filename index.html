@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NBS Print Studio · Tirunelveli</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;600&family=Noto+Sans+Tamil:wght@400;600&display=swap" rel="stylesheet">
+<!--
+PHOTOS: upload JPG files into the "images" folder of the repository, named exactly:
+welcome.jpg, shop-front.jpg, stationery.jpg, printing-counter.jpg, pvc-id-cards.jpg, photo-magnets.jpg, lamination-binding.jpg
+VIDEOS: upload short MP4 files into a "videos" folder (demo-1.mp4, demo-2.mp4, demo-3.mp4), then remove the comment markers around the video line in each video tile.
+For long videos, use an iframe instead (YouTube unlisted or Google Drive preview link).
+INSTAGRAM: replace POST_CODE_1.. with the code from an Instagram post link (instagram.com/p/CODE/), and remove the comment markers around the iframe line.
+-->
+<style>
+:root{--side:250px;--top:58px;--base:78px;--ink:#1c1250;--mut:#5b5486;--v:#5a2bff;--m:#e0289a;--o:#ff7a2f;--y:#ffd23f}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.6 Figtree,"Noto Sans Tamil",system-ui,sans-serif;color:var(--ink);background:#3412b5}
+body::before{content:"";position:fixed;inset:0;z-index:-2;
+  background:linear-gradient(180deg,#3412b5,#6a1fd0 18%,#c8279f 42%,#ff6a4a 68%,#ffa03a 84%,#3412b5);
+  background-size:100% 600%;background-position:0 var(--p,0%);animation:drift 70s ease-in-out infinite alternate}
+.js body::before{animation:none}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(rgba(255,255,255,.14) 1.4px,transparent 1.8px) 0 0/20px 20px}
+@keyframes drift{to{background-position:0 100%}}
+a{color:inherit}
+:focus-visible,.lang:has(:focus-visible){outline:3px solid var(--y);outline-offset:3px}
+.t{display:none!important}
+body:has(#lta:checked) .t{display:revert!important}
+body:has(#lta:checked) .e{display:none!important}
+body:has(#lta:checked) .facts b.t,body:has(#lta:checked) address small.t{display:block!important}
+
+/* top bar + language */
+.top{position:fixed;inset:0 0 auto 0;height:var(--top);z-index:30;display:flex;align-items:center;justify-content:space-between;
+  padding:0 22px;background:rgba(20,6,70,.88);backdrop-filter:blur(8px);color:#fff}
+.brand{text-decoration:none;display:flex;align-items:baseline;gap:10px}
+.brand b{font:800 26px Bricolage Grotesque,sans-serif;letter-spacing:.5px}
+.brand small{color:#cdbfff;font-size:14px}
+.lang{position:relative;display:flex;background:rgba(255,255,255,.14);border-radius:999px;padding:3px}
+.lang input{position:absolute;opacity:0;pointer-events:none}
+.lang label{padding:6px 16px;border-radius:999px;cursor:pointer;font-weight:600;font-size:15px}
+body:has(#len:checked) label[for=len],body:has(#lta:checked) label[for=lta]{background:var(--y);color:#2a1700}
+
+/* left menu */
+.side{position:fixed;top:var(--top);bottom:0;left:0;width:var(--side);z-index:20;padding:22px 16px;display:flex;flex-direction:column;
+  background:rgba(20,6,70,.72);backdrop-filter:blur(8px);color:#e9e2ff}
+.nav{display:flex;flex-direction:column;gap:3px}
+.nav a{padding:9px 14px;border-radius:12px 4px 12px 4px;text-decoration:none;font-weight:500;border-left:4px solid transparent}
+.nav a:hover{background:rgba(255,255,255,.1)}
+.nav a.on{background:rgba(255,255,255,.16);border-left-color:var(--y);color:#fff}
+.call{margin-top:auto;text-align:center;padding:12px;border-radius:999px;background:var(--y);color:#2a1700;font-weight:600;text-decoration:none}
+
+/* stacked cards */
+main{margin-left:var(--side);padding:var(--base) 28px 20px}
+.a{display:block;scroll-margin-top:var(--base)}
+.card{position:relative;max-width:1000px;margin:0 auto 30px;padding:54px 54px 58px;border-radius:6px 28px 6px 28px;
+  background:linear-gradient(90deg,var(--v),var(--m),var(--o)) top/100% 6px no-repeat,#fff;
+  box-shadow:0 -12px 40px rgba(20,5,80,.35);transform-origin:50% 0;will-change:transform}
+.js .card{position:sticky;top:var(--t,var(--base))}
+h2{font:800 clamp(28px,4vw,42px)/1.1 Bricolage Grotesque,sans-serif;margin-bottom:10px}
+.lead{font-size:18px;color:var(--mut);max-width:60ch;margin-bottom:26px}
+
+/* hero */
+.hero{background:none;box-shadow:none;color:#fff;min-height:calc(100vh - var(--base) - 20px);display:flex;flex-direction:column;justify-content:center;padding:20px 10px}
+.mark{font:800 clamp(110px,22vw,240px)/.9 Bricolage Grotesque,sans-serif;letter-spacing:-6px;margin-bottom:28px;
+  text-shadow:-7px -5px 0 #17c3ff,7px 5px 0 var(--m)}
+.hero h1{font:800 clamp(26px,3.4vw,40px)/1.15 Bricolage Grotesque,sans-serif;max-width:21ch;margin-bottom:12px;color:var(--y)}
+.hero p{font-size:19px;max-width:54ch;margin-bottom:26px;color:#f1eaff}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px 10px 999px 10px;font-weight:600;text-decoration:none;border:2px solid transparent}
+.btn.p{background:var(--y);color:#2a1700}.btn.s{border-color:#fff;color:#fff}.btn.w{background:#25d366;color:#07240f}.btn.d{background:var(--ink);color:#fff}
+
+/* content */
+.two{display:grid;grid-template-columns:1.2fr 1fr;gap:32px}
+.facts{list-style:none;padding:0;display:grid;gap:14px}
+.facts li{padding-left:16px;border-left:5px solid var(--v)}
+.facts li:nth-child(2){border-color:var(--m)}.facts li:nth-child(3){border-color:var(--o)}
+.facts b{display:block}
+.welcome{background:#f4efff;border-radius:20px 4px 20px 4px;padding:22px 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.sv{padding:18px 20px;border-radius:4px 20px 4px 20px;border:1px solid #e3dcf7;border-top:6px solid var(--v)}
+.sv:nth-child(3n+2){border-top-color:var(--m);border-radius:20px 4px 20px 4px}.sv:nth-child(3n){border-top-color:var(--o)}
+.sv h3{font:700 18px/1.3 Bricolage Grotesque,sans-serif;margin-bottom:4px}
+.sv p{font-size:15px;color:var(--mut)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.ph{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:16px 4px 16px 4px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#ece4ff,#ffe3f1);color:var(--mut);font-size:14px}
+.ph::before{content:"+ photo"}.vid::before{content:"+ video"}.vid{aspect-ratio:16/9}.ig::before{content:"+ post"}
+.ig{aspect-ratio:auto;height:460px}
+.ph i{position:absolute;inset:0;background-size:cover;background-position:center}
+.ph iframe,.ph video{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover;background:#000}
+.ph figcaption{position:absolute;inset:auto 0 0 0;padding:8px 12px;background:linear-gradient(transparent,rgba(28,8,90,.85));color:#fff;font-weight:600;font-size:14.5px;pointer-events:none}
+.vids{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.steps{display:grid;grid-template-columns:1fr 240px;gap:32px;align-items:center}
+ol{list-style:none;padding:0;counter-reset:s;display:grid;gap:14px}
+ol li{counter-increment:s;display:flex;gap:14px;align-items:center;font:600 19px/1.3 Bricolage Grotesque,Noto Sans Tamil,sans-serif}
+ol li::before{content:counter(s);flex:none;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--v);color:#fff;font-size:24px}
+ol li:nth-child(2)::before{background:var(--m)}ol li:nth-child(3)::before{background:var(--o)}ol li:nth-child(4)::before{background:var(--y);color:#2a1700}
+.qr{border:2px dashed var(--v);border-radius:22px;padding:18px;text-align:center;font-size:14px;color:var(--mut)}
+.qr svg{width:100%;max-width:170px}
+.dark{background:linear-gradient(90deg,var(--v),var(--m),var(--o)) top/100% 6px no-repeat,#241072;color:#fff}
+.dark .lead{color:#d9ccff}
+details{border:1px solid #e3dcf7;border-radius:14px;margin-bottom:10px;overflow:hidden}
+summary{cursor:pointer;padding:15px 20px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:14px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:800 22px/1 Bricolage Grotesque,sans-serif;color:var(--m)}
+details[open] summary::after{content:"–"}
+details p{padding:0 20px 16px;color:var(--mut);font-size:16px}
+.soc{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:24px;align-items:start}
+.soc h3,.visit h3{font:700 19px Bricolage Grotesque,sans-serif;margin-bottom:10px}
+.fb{width:100%;height:480px;border:0;border-radius:16px;background:#f4efff}
+.igs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin-bottom:14px}
+.visit{display:grid;grid-template-columns:1fr 1.3fr;gap:28px}
+address{font-style:normal;display:grid;gap:14px;margin-bottom:16px}
+address div{padding-left:16px;border-left:5px solid var(--v)}
+address div:nth-child(2){border-color:var(--m)}address div:nth-child(3){border-color:var(--o)}
+address small{display:block;color:var(--mut);font-size:13.5px}
+address a{font-weight:600;text-decoration:none}
+.map{width:100%;min-height:320px;border:0;border-radius:20px 4px 20px 4px;background:#ece4ff}
+footer{text-align:center;color:#fff;font-size:14px;padding:6px 0 30px}
+
+@media (max-width:900px){
+  :root{--base:118px}
+  .top{padding:0 12px}.brand small{display:none}
+  .side{top:var(--top);bottom:auto;left:0;right:0;width:auto;height:46px;padding:6px 10px;flex-direction:row}
+  .nav{flex-direction:row;overflow-x:auto;scrollbar-width:none}
+  .nav a{white-space:nowrap;padding:7px 12px}.call{display:none}
+  main{margin-left:0;padding:var(--base) 12px 10px}
+  .card{padding:38px 22px 42px}
+  .two,.steps,.soc,.visit{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}body::before{animation:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#home"><b>NBS</b><small>Print Studio</small></a>
+  <div class="lang" role="radiogroup" aria-label="Language">
+    <input type="radio" name="l" id="len" checked><label for="len">English</label>
+    <input type="radio" name="l" id="lta"><label for="lta">தமிழ்</label>
+  </div>
+</header>
+
+<aside class="side">
+  <nav class="nav" aria-label="Sections">
+    <a href="#home"><span class="e">Home</span><span class="t">முகப்பு</span></a>
+    <a href="#about"><span class="e">About us</span><span class="t">எங்களைப் பற்றி</span></a>
+    <a href="#services"><span class="e">Services</span><span class="t">சேவைகள்</span></a>
+    <a href="#gallery"><span class="e">Gallery</span><span class="t">புகைப்படங்கள்</span></a>
+    <a href="#videos"><span class="e">Videos</span><span class="t">வீடியோக்கள்</span></a>
+    <a href="#selfservice"><span class="e">Print it yourself</span><span class="t">நீங்களே பிரிண்ட்</span></a>
+    <a href="#studio"><span class="e">For Xerox shops</span><span class="t">Xerox கடைகளுக்கு</span></a>
+    <a href="#faq"><span class="e">FAQ</span><span class="t">கேள்விகள்</span></a>
+    <a href="#social"><span class="e">Follow us</span><span class="t">பின்தொடருங்கள்</span></a>
+    <a href="#visit"><span class="e">Visit &amp; contact</span><span class="t">தொடர்பு</span></a>
+  </nav>
+  <a class="call" href="tel:+917010500045">70105 00045</a>
+</aside>
+
+<main>
+<i class="a" id="home"></i>
+<section class="card hero">
+  <div class="mark" aria-label="NBS">NBS</div>
+  <h1 class="e">Everyday essentials and print services, under one roof.</h1>
+  <h1 class="t">அன்றாடத் தேவைகளும் அச்சு சேவைகளும் ஒரே கூரையின் கீழ்.</h1>
+  <p class="e">Stationery, printing, photocopy, lamination, passport photos, PVC ID cards and photo magnets. Quick, friendly and affordable.</p>
+  <p class="t">விரைவான, நட்பான மற்றும் மலிவான சேவைக்கு எங்களை அணுகுங்கள்!</p>
+  <div class="btns">
+    <a class="btn p" href="#services"><span class="e">See our services</span><span class="t">சேவைகளைப் பாருங்கள்</span></a>
+    <a class="btn s" href="#selfservice"><span class="e">Print it yourself</span><span class="t">நீங்களே பிரிண்ட்</span></a>
+    <a class="btn w" href="https://wa.me/917010500045" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</section>
+
+<i class="a" id="about"></i>
+<section class="card">
+  <h2><span class="e">About us</span><span class="t">எங்களைப் பற்றி</span></h2>
+  <p class="lead e">At NBS, we bring everyday convenience and reliable print services together in one place.</p>
+  <p class="lead t">எங்கள் கடையில் அன்றாடத் தேவைகளும் நம்பகமான அச்சு சேவைகளும் ஒரே இடத்தில்.</p>
+  <div class="two">
+    <ul class="facts">
+      <li><b class="e">Stationery &amp; general store</b><b class="t">ஸ்டேஷனரி மற்றும் பொதுவான பொருட்கள்</b>
+        <span class="e">School and office supplies, daily essentials, bottled beverages, biscuits and chocolates.</span>
+        <span class="t">பள்ளி, அலுவலக எழுதுபொருட்கள், குளிர்பானங்கள், பிஸ்கட், சாக்லேட்டுகள்.</span></li>
+      <li><b class="e">Print &amp; document services</b><b class="t">பிரிண்டிங் மற்றும் ஆவண சேவைகள்</b>
+        <span class="e">High-quality printing, photocopying, lamination, spiral binding and instant passport-size photos.</span>
+        <span class="t">உயர்தர பிரிண்டிங், ஜெராக்ஸ், லேமினேஷன், ஸ்பைரல் பைண்டிங், உடனடி பாஸ்போர்ட் புகைப்படங்கள்.</span></li>
+      <li><b class="e">ID cards &amp; custom prints</b><b class="t">அடையாள அட்டைகள் மற்றும் தனிப்பயன் அச்சிட்டுகள்</b>
+        <span class="e">Durable PVC cards (Aadhaar, License, Family Card, etc.) and personalised photo magnets.</span>
+        <span class="t">PVC அட்டைகள் (ஆதார், உரிமம், குடும்ப அட்டை) மற்றும் புகைப்பட காந்தங்கள்.</span></li>
+    </ul>
+    <div class="welcome">
+      <figure class="ph" style="margin-bottom:14px"><i style="background-image:url(images/welcome.jpg)"></i><figcaption><span class="e">Welcome to NBS</span><span class="t">NBS-க்கு வரவேற்கிறோம்</span></figcaption></figure>
+      <h3 class="t" style="margin-bottom:8px">வரவேற்கிறோம்!</h3>
+      <p class="e">Walk in for a notebook, walk out with a laminated certificate and a cold drink.</p>
+      <p class="t">எங்கள் கடைக்கு உங்களை அன்புடன் வரவேற்கிறோம்!</p></div>
+  </div>
+</section>
+
+<i class="a" id="services"></i>
+<section class="card">
+  <h2><span class="e">What we offer</span><span class="t">எங்கள் சேவைகள்</span></h2>
+  <p class="lead e">Everything on this list is available at the shop.</p>
+  <p class="lead t">இவை அனைத்தும் கடையில் கிடைக்கும்.</p>
+  <div class="grid">
+    <div class="sv"><h3 class="e">Stationery &amp; store</h3><h3 class="t">ஸ்டேஷனரி மற்றும் பொருட்கள்</h3><p class="e">School and office supplies, drinks, biscuits, chocolates.</p></div>
+    <div class="sv"><h3 class="e">Printing &amp; photocopy</h3><h3 class="t">பிரிண்டிங், ஜெராக்ஸ்</h3><p class="e">Colour and black &amp; white prints and copies.</p></div>
+    <div class="sv"><h3 class="e">Lamination</h3><h3 class="t">லேமினேஷன்</h3><p class="e">Protect certificates, cards and papers.</p></div>
+    <div class="sv"><h3 class="e">Spiral binding</h3><h3 class="t">ஸ்பைரல் பைண்டிங்</h3><p class="e">Neat binding for projects and reports.</p></div>
+    <div class="sv"><h3 class="e">Passport photos</h3><h3 class="t">பாஸ்போர்ட் புகைப்படங்கள்</h3><p class="e">Instant, ready while you wait.</p></div>
+    <div class="sv"><h3 class="e">PVC ID cards</h3><h3 class="t">PVC அடையாள அட்டைகள்</h3><p class="e">Aadhaar, License, Family Card and more.</p></div>
+    <div class="sv"><h3 class="e">Photo magnets</h3><h3 class="t">புகைப்பட காந்தங்கள்</h3><p class="e">Your favourite photo as a fridge magnet.</p></div>
+  </div>
+</section>
+
+<i class="a" id="gallery"></i>
+<section class="card">
+  <h2><span class="e">Our shop &amp; products</span><span class="t">எங்கள் கடை மற்றும் பொருட்கள்</span></h2>
+  <p class="lead e">A look inside NBS.</p><p class="lead t">NBS கடையின் ஒரு பார்வை.</p>
+  <div class="gal">
+    <figure class="ph"><i style="background-image:url(images/shop-front.jpg)"></i><figcaption><span class="e">Shop front</span><span class="t">கடை முகப்பு</span></figcaption></figure>
+    <figure class="ph"><i style="background-image:url(images/stationery.jpg)"></i><figcaption><span class="e">Stationery</span><span class="t">ஸ்டேஷனரி</span></figcaption></figure>
+    <figure class="ph"><i style="background-image:url(images/printing-counter.jpg)"></i><figcaption><span class="e">Printing counter</span><span class="t">பிரிண்டிங் கவுண்டர்</span></figcaption></figure>
+    <figure class="ph"><i style="background-image:url(images/pvc-id-cards.jpg)"></i><figcaption><span class="e">PVC ID cards</span><span class="t">PVC அட்டைகள்</span></figcaption></figure>
+    <figure class="ph"><i style="background-image:url(images/photo-magnets.jpg)"></i><figcaption><span class="e">Photo magnets</span><span class="t">புகைப்பட காந்தங்கள்</span></figcaption></figure>
+    <figure class="ph"><i style="background-image:url(images/lamination-binding.jpg)"></i><figcaption><span class="e">Lamination &amp; binding</span><span class="t">லேமினேஷன், பைண்டிங்</span></figcaption></figure>
+  </div>
+</section>
+
+<i class="a" id="videos"></i>
+<section class="card">
+  <h2><span class="e">Videos</span><span class="t">வீடியோக்கள்</span></h2>
+  <p class="lead e">See how printing at NBS works.</p><p class="lead t">NBS-ல் பிரிண்டிங் எப்படி நடக்கிறது என்று பாருங்கள்.</p>
+  <div class="vids">
+    <figure class="ph vid"><!-- <video controls preload="metadata" src="videos/demo-1.mp4"></video> --><figcaption><span class="e">Self-service print demo</span><span class="t">சுய-சேவை பிரிண்ட் டெமோ</span></figcaption></figure>
+    <figure class="ph vid"><!-- <video controls preload="metadata" src="videos/demo-2.mp4"></video> --><figcaption><span class="e">NBS Print Studio demo</span><span class="t">NBS Print Studio டெமோ</span></figcaption></figure>
+    <figure class="ph vid"><!-- <video controls preload="metadata" src="videos/demo-3.mp4"></video> --><figcaption><span class="e">Shop video</span><span class="t">கடை வீடியோ</span></figcaption></figure>
+  </div>
+</section>
+
+<i class="a" id="selfservice"></i>
+<section class="card">
+  <h2><span class="e">Don't wait in line. Print it yourself.</span><span class="t">வரிசையில் காத்திருக்க வேண்டாம்!</span></h2>
+  <p class="lead e">Send a document to the printer from your own phone.</p><p class="lead t">உங்கள் போனிலிருந்தே ஆவணத்தை அச்சிடுங்கள்.</p>
+  <div class="steps">
+    <ol>
+      <li><span class="e">Scan the QR code</span><span class="t">QR குறியீட்டை ஸ்கேன் செய்யுங்கள்</span></li>
+      <li><span class="e">Select your document</span><span class="t">ஆவணத்தைத் தேர்ந்தெடுக்கவும்</span></li>
+      <li><span class="e">Choose colour or B/W, and copies</span><span class="t">Color அல்லது B/W, பிரதிகள்</span></li>
+      <li><span class="e">Collect at the counter</span><span class="t">கவுண்டரில் பெற்றுக்கொள்ளுங்கள்</span></li>
+    </ol>
+    <div class="qr">
+      <svg viewBox="0 0 100 100" role="img" aria-label="QR placeholder"><g fill="#1c1250">
+        <path d="M6 6h28v28H6zM12 12v16h16V12zM66 6h28v28H66zM72 12v16h16V12zM6 66h28v28H6zM12 72v16h16V72z" fill-rule="evenodd"/>
+        <rect x="17" y="17" width="6" height="6"/><rect x="77" y="17" width="6" height="6"/><rect x="17" y="77" width="6" height="6"/>
+        <rect x="42" y="8" width="6" height="6"/><rect x="52" y="20" width="6" height="6"/><rect x="42" y="42" width="6" height="6"/>
+        <rect x="58" y="50" width="6" height="6"/><rect x="76" y="46" width="6" height="6"/><rect x="42" y="64" width="6" height="6"/>
+        <rect x="60" y="76" width="6" height="6"/><rect x="86" y="70" width="6" height="6"/><rect x="76" y="88" width="6" height="6"/><rect x="8" y="46" width="6" height="6"/></g></svg>
+      <p>Replace with your portal QR</p>
+    </div>
+  </div>
+</section>
+
+<i class="a" id="studio"></i>
+<section class="card dark">
+  <h2><span class="e">Want NBS Print Studio for your Xerox shop?</span><span class="t">உங்கள் Xerox கடைக்கு NBS Print Studio வேண்டுமா?</span></h2>
+  <p class="lead e">See QR self-service printing and smart queue management working in real time on your own counter.</p>
+  <p class="lead t">QR சுய-சேவை பிரிண்டிங் மற்றும் ஸ்மார்ட் வரிசை மேலாண்மையை உங்கள் கவுண்டரில் நேரடியாகப் பாருங்கள்.</p>
+  <div class="btns">
+    <a class="btn p" href="mailto:print627003@gmail.com?subject=NBS%20Print%20Studio%20live%20demo"><span class="e">Book a live demo</span><span class="t">டெமோ பதிவு செய்யுங்கள்</span></a>
+    <a class="btn w" href="https://wa.me/917010500045?text=Hi%2C%20I%27d%20like%20a%20demo%20of%20NBS%20Print%20Studio" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</section>
+
+<i class="a" id="faq"></i>
+<section class="card">
+  <h2><span class="e">Quick answers</span><span class="t">கேள்விகள்</span></h2>
+  <details><summary><span class="e">How does self-service printing work?</span><span class="t">சுய-சேவை பிரிண்டிங் எப்படி?</span></summary>
+    <p class="e">Scan the QR code, select your document, choose colour or B/W and copies, then collect at the counter.</p>
+    <p class="t">QR-ஐ ஸ்கேன் செய்து, ஆவணத்தைத் தேர்ந்தெடுத்து, Color/B&amp;W மற்றும் பிரதிகளைக் குறிப்பிட்டு, கவுண்டரில் பெறுங்கள்.</p></details>
+  <details><summary><span class="e">Which ID cards can you print?</span><span class="t">எந்த அட்டைகளை அச்சிடுவீர்கள்?</span></summary>
+    <p class="e">Durable PVC cards such as Aadhaar, License and Family Card. Ask at the counter for others.</p>
+    <p class="t">ஆதார், உரிமம், குடும்ப அட்டை போன்ற PVC அட்டைகள். மற்றவற்றிற்கு கடையில் கேளுங்கள்.</p></details>
+  <details><summary><span class="e">Do you take passport-size photos?</span><span class="t">பாஸ்போர்ட் புகைப்படம் எடுப்பீர்களா?</span></summary>
+    <p class="e">Yes, instant passport-size photos are available at the shop.</p>
+    <p class="t">ஆம், உடனடி பாஸ்போர்ட் அளவு புகைப்படங்கள் கிடைக்கும்.</p></details>
+  <details><summary><span class="e">Can you make a magnet from my photo?</span><span class="t">என் புகைப்படத்தில் காந்தம் செய்வீர்களா?</span></summary>
+    <p class="e">Yes, we make personalised photo memory magnets.</p>
+    <p class="t">ஆம், புகைப்பட காந்தங்கள் செய்து தருகிறோம்.</p></details>
+</section>
+
+<i class="a" id="social"></i>
+<section class="card">
+  <h2><span class="e">Follow our work</span><span class="t">எங்கள் பணிகளைப் பின்தொடருங்கள்</span></h2>
+  <div class="soc">
+    <div>
+      <h3>Facebook</h3>
+      <iframe class="fb" title="NBS on Facebook" loading="lazy" scrolling="no" allow="encrypted-media"
+        src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D61590981365946&tabs=timeline&width=340&height=480&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=false"></iframe>
+    </div>
+    <div>
+      <h3>Instagram</h3>
+      <div class="igs">
+        <figure class="ph ig"><!-- <iframe src="https://www.instagram.com/p/POST_CODE_1/embed" loading="lazy"></iframe> --></figure>
+        <figure class="ph ig"><!-- <iframe src="https://www.instagram.com/p/POST_CODE_2/embed" loading="lazy"></iframe> --></figure>
+        <figure class="ph ig"><!-- <iframe src="https://www.instagram.com/p/POST_CODE_3/embed" loading="lazy"></iframe> --></figure>
+      </div>
+      <div class="btns">
+        <a class="btn d" href="https://www.instagram.com/nbsprintstudio/" target="_blank" rel="noopener">Follow @nbsprintstudio</a>
+        <a class="btn d" href="https://www.facebook.com/profile.php?id=61590981365946" target="_blank" rel="noopener">Facebook Page</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<i class="a" id="visit"></i>
+<section class="card">
+  <h2><span class="e">Visit &amp; contact</span><span class="t">கடைக்கு வாருங்கள்</span></h2>
+  <div class="visit">
+    <div>
+      <address>
+        <div><small class="e">Address</small><small class="t">முகவரி</small>8F, Tiruvandrum Road,<br>Vannar Pettai, Tirunelveli 627003</div>
+        <div><small class="e">Phone &amp; WhatsApp</small><small class="t">தொலைபேசி &amp; WhatsApp</small><a href="tel:+917010500045">70105 00045</a></div>
+        <div><small class="e">Email</small><small class="t">மின்னஞ்சல்</small><a href="mailto:print627003@gmail.com">print627003@gmail.com</a></div>
+      </address>
+      <a class="btn w" href="https://wa.me/917010500045" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <iframe class="map" title="NBS location" loading="lazy" src="https://maps.google.com/maps?ll=8.727885,77.720235&q=8.72796,77.720227&z=17&output=embed"></iframe>
+  </div>
+</section>
+<footer>© NBS Print Studio · Tirunelveli</footer>
+</main>
+
+<script>
+(function(){
+var d=document,r=d.documentElement,cs=[].slice.call(d.querySelectorAll('.card')),
+as=[].slice.call(d.querySelectorAll('.a')),ls=[].slice.call(d.querySelectorAll('.nav a')),busy=0;
+r.className+=' js';
+function base(){return parseInt(getComputedStyle(r).getPropertyValue('--base'))||78}
+function fit(){var b=base(),vh=innerHeight;cs.forEach(function(c){c.style.setProperty('--t',Math.min(b,vh-c.offsetHeight-16)+'px')});tick()}
+function tick(){busy=0;var b=base(),vh=innerHeight,y=scrollY,mx=Math.max(1,r.scrollHeight-vh),cur=0;
+r.style.setProperty('--p',(y/mx*100).toFixed(2)+'%');
+cs.forEach(function(c,i){var n=cs[i+1];if(!n)return;var p=Math.min(1,Math.max(0,1-(n.getBoundingClientRect().top-b)/(vh-b)));
+ c.style.filter=p>.02?'brightness('+(1-.4*p).toFixed(3)+')':'';c.style.transform=p>.02?'scale('+(1-.03*p).toFixed(4)+')':''});
+as.forEach(function(a,i){if(a.getBoundingClientRect().top<=b+60)cur=i});
+ls.forEach(function(l,i){l.classList.toggle('on',i===cur)})}
+addEventListener('scroll',function(){if(!busy){busy=1;requestAnimationFrame(tick)}},{passive:true});
+addEventListener('resize',fit);addEventListener('load',fit);
+if(window.ResizeObserver){var ro=new ResizeObserver(fit);cs.forEach(function(c){ro.observe(c)})}
+fit();
+})();
+</script>
+</body>
+</html>
