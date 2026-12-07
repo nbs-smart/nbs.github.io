@@ -8,8 +8,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;600&family=Noto+Sans+Tamil:wght@400;600&display=swap" rel="stylesheet">
 <!--
-PHOTOS: upload JPG files into the "images" folder of the repository, named exactly:
-welcome.jpg, shop-front.jpg, stationery.jpg, printing-counter.jpg, pvc-id-cards.jpg, photo-magnets.jpg, lamination-binding.jpg
+PHOTOS: upload JPEG files into the "images" folder of the repository, named exactly:
+welcome.jpeg, shop-front.jpeg, stationery.jpeg, printing-counter.jpeg, pvc-id-cards.jpeg, photo-magnets.jpeg, lamination-binding.jpeg
 VIDEOS: upload short MP4 files into a "videos" folder (demo-1.mp4, demo-2.mp4, demo-3.mp4), then remove the comment markers around the video line in each video tile.
 For long videos, use an iframe instead (YouTube unlisted or Google Drive preview link).
 INSTAGRAM: replace POST_CODE_1.. with the code from an Instagram post link (instagram.com/p/CODE/), and remove the comment markers around the iframe line.
@@ -92,6 +92,7 @@ h2{font:800 clamp(28px,4vw,42px)/1.1 Bricolage Grotesque,sans-serif;margin-botto
 .ph i{position:absolute;inset:0;background-size:cover;background-position:center}
 .ph iframe,.ph video{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover;background:#000}
 .ph figcaption{position:absolute;inset:auto 0 0 0;padding:8px 12px;background:linear-gradient(transparent,rgba(28,8,90,.85));color:#fff;font-weight:600;font-size:14.5px;pointer-events:none}
+.vid figcaption{inset:0 0 auto 0;padding-bottom:20px;background:linear-gradient(rgba(28,8,90,.85),transparent)}
 .vids{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
 .steps{display:grid;grid-template-columns:1fr 240px;gap:32px;align-items:center}
 ol{list-style:none;padding:0;counter-reset:s;display:grid;gap:14px}
@@ -193,7 +194,7 @@ footer{text-align:center;color:#fff;font-size:14px;padding:6px 0 30px}
         <span class="t">PVC அட்டைகள் (ஆதார், உரிமம், குடும்ப அட்டை) மற்றும் புகைப்பட காந்தங்கள்.</span></li>
     </ul>
     <div class="welcome">
-      <figure class="ph" style="margin-bottom:14px"><i style="background-image:url(images/welcome.jpg)"></i><figcaption><span class="e">Welcome to NBS</span><span class="t">NBS-க்கு வரவேற்கிறோம்</span></figcaption></figure>
+      <figure class="ph" style="margin-bottom:14px"><i style="background-image:url(images/welcome.jpeg)"></i><figcaption><span class="e">Welcome to NBS</span><span class="t">NBS-க்கு வரவேற்கிறோம்</span></figcaption></figure>
       <h3 class="t" style="margin-bottom:8px">வரவேற்கிறோம்!</h3>
       <p class="e">Walk in for a notebook, walk out with a laminated certificate and a cold drink.</p>
       <p class="t">எங்கள் கடைக்கு உங்களை அன்புடன் வரவேற்கிறோம்!</p></div>
@@ -221,12 +222,12 @@ footer{text-align:center;color:#fff;font-size:14px;padding:6px 0 30px}
   <h2><span class="e">Our shop &amp; products</span><span class="t">எங்கள் கடை மற்றும் பொருட்கள்</span></h2>
   <p class="lead e">A look inside NBS.</p><p class="lead t">NBS கடையின் ஒரு பார்வை.</p>
   <div class="gal">
-    <figure class="ph"><i style="background-image:url(images/shop-front.jpg)"></i><figcaption><span class="e">Shop front</span><span class="t">கடை முகப்பு</span></figcaption></figure>
-    <figure class="ph"><i style="background-image:url(images/stationery.jpg)"></i><figcaption><span class="e">Stationery</span><span class="t">ஸ்டேஷனரி</span></figcaption></figure>
-    <figure class="ph"><i style="background-image:url(images/printing-counter.jpg)"></i><figcaption><span class="e">Printing counter</span><span class="t">பிரிண்டிங் கவுண்டர்</span></figcaption></figure>
-    <figure class="ph"><i style="background-image:url(images/pvc-id-cards.jpg)"></i><figcaption><span class="e">PVC ID cards</span><span class="t">PVC அட்டைகள்</span></figcaption></figure>
-    <figure class="ph"><i style="background-image:url(images/photo-magnets.jpg)"></i><figcaption><span class="e">Photo magnets</span><span class="t">புகைப்பட காந்தங்கள்</span></figcaption></figure>
-    <figure class="ph"><i style="background-image:url(images/lamination-binding.jpg)"></i><figcaption><span class="e">Lamination &amp; binding</span><span class="t">லேமினேஷன், பைண்டிங்</span></figcaption></figure>
+    <figure class="ph"><i style="background-image:url(images/shop-front.jpeg)"></i><figcaption><span class="e">Shop front</span><span class="t">கடை முகப்பு</span></figcaption></figure>
+    <figure class="ph"><i style="background-image:url(images/stationery.jpeg)"></i><figcaption><span class="e">Stationery</span><span class="t">ஸ்டேஷனரி</span></figcaption></figure>
+    <figure class="ph"><i style="background-image:url(images/printing-counter.jpeg)"></i><figcaption><span class="e">Printing counter</span><span class="t">பிரிண்டிங் கவுண்டர்</span></figcaption></figure>
+    <figure class="ph"><i style="background-image:url(images/pvc-id-cards.jpeg)"></i><figcaption><span class="e">PVC ID cards</span><span class="t">PVC அட்டைகள்</span></figcaption></figure>
+    <figure class="ph"><i style="background-image:url(images/photo-magnets.jpeg)"></i><figcaption><span class="e">Photo magnets</span><span class="t">புகைப்பட காந்தங்கள்</span></figcaption></figure>
+    <figure class="ph"><i style="background-image:url(images/lamination-binding.jpeg)"></i><figcaption><span class="e">Lamination &amp; binding</span><span class="t">லேமினேஷன், பைண்டிங்</span></figcaption></figure>
   </div>
 </section>
 
@@ -235,9 +236,8 @@ footer{text-align:center;color:#fff;font-size:14px;padding:6px 0 30px}
   <h2><span class="e">Videos</span><span class="t">வீடியோக்கள்</span></h2>
   <p class="lead e">See how printing at NBS works.</p><p class="lead t">NBS-ல் பிரிண்டிங் எப்படி நடக்கிறது என்று பாருங்கள்.</p>
   <div class="vids">
-    <figure class="ph vid"><!-- <video controls preload="metadata" src="videos/demo-1.mp4"></video> --><figcaption><span class="e">Self-service print demo</span><span class="t">சுய-சேவை பிரிண்ட் டெமோ</span></figcaption></figure>
-    <figure class="ph vid"><!-- <video controls preload="metadata" src="videos/demo-2.mp4"></video> --><figcaption><span class="e">NBS Print Studio demo</span><span class="t">NBS Print Studio டெமோ</span></figcaption></figure>
-    <figure class="ph vid"><!-- <video controls preload="metadata" src="videos/demo-3.mp4"></video> --><figcaption><span class="e">Shop video</span><span class="t">கடை வீடியோ</span></figcaption></figure>
+    <figure class="ph vid"><video controls preload="metadata" src="videos/demo-1.mp4"></video><figcaption><span class="e">Self-service print demo</span><span class="t">சுய-சேவை பிரிண்ட் டெமோ</span></figcaption></figure>
+    <figure class="ph vid"><video controls preload="metadata" src="videos/demo-2.mp4"></video><figcaption><span class="e">NBS Print Studio demo</span><span class="t">NBS Print Studio டெமோ</span></figcaption></figure>
   </div>
 </section>
 
